@@ -9,13 +9,9 @@ export const docs = defineDocs({
       title: z.string().optional().default('Untitled')
     })
   },
-  meta: {
-    schema: metaSchema
-  }
 });
 
 export default defineConfig({
-  lastModifiedTime: 'git',
   mdxOptions: {
     // MDX options
   }
