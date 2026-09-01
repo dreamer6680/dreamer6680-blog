@@ -1,0 +1,19 @@
+{
+  "Documentation": "文档",
+  "nav": {
+    "home": "首页",
+    "docs": "文档",
+    "blog": "博客",
+    "about": "关于"
+  },
+  "footer": {
+    "links": "链接",
+    "community": "社区",
+    "resources": "资源"
+  },
+  "introduction": "使用文档",
+  "study-note": "笔记",
+  "eight-part-essay": "八股",
+  "some-things": "思考",
+  "algorithm": "算法"
+}
