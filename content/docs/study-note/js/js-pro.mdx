@@ -20,7 +20,7 @@
 
 ![](/img/static/js-pro/L8LibBB5go9bf5x8cABc1LiBnpd.png)
 
-## 垃圾回收机制（GC）
+## 垃圾回收机制 (GC)
 
 ![](/img/static/js-pro/PhjibIGc3oY2SOxyapfcaRNWnud.png)
 
@@ -58,7 +58,7 @@
 
 ![](/img/static/js-pro/VOP3bNsFjo7UVWxn8jNc26e4nGS.png)
 
-> [!TIP]
+> [！TIP]
 > 上述的闭包的 count 可以通过访问 result，访问 fun，再访问 fn 的 count 访问到，所以不会被回收
 
 ## 变量提升
@@ -71,7 +71,7 @@
 
 定义：函数可以在声明前调用
 
-> [!TIP]
+> [！TIP]
 > 只提升声明，不提升调用，不提升赋值
 
 ```typescript
@@ -221,7 +221,7 @@ const [uname:userName,age]={ uname:"pink",age:10}
 
 ![](/img/static/js-pro/T0lPbGPbLoTEglx9fnfc9rSGnCg.png)
 
-### 数组遍历（foreach）
+### 数组遍历 (foreach)
 
 ![](/img/static/js-pro/AQvEbL6GAodRHvxVIElcRijUn8d.png)
 
@@ -275,9 +275,9 @@ const obj = new Object({name:'pink'})
 
 ![](/img/static/js-pro/WvaWbr0SLoOPMUxOxrPch0DFnMP.png)
 
-> [!TIP]
+> [！TIP]
 > 实例对象就是构造函数构造出来的对象，静态成员是指直接访问构造函数的内容
-> 比如 Person 的属性就是静态成员，利用构造函数 new 的对象如果要访问静态方法，需要采用构造函数.静态方法(对象)的方式
+> 比如 Person 的属性就是静态成员，利用构造函数 new 的对象如果要访问静态方法，需要采用构造函数。静态方法 (对象) 的方式
 
 ## 内置构造函数
 
@@ -336,8 +336,8 @@ const arr = [1,2,3,4,5,6,7,8,9,10]
 
 ![](/img/static/js-pro/LlFUbo97eoAuvBxCz6mcd0Y9nBd.png)
 
-假设数组[1,5,6]
-没有初始值,把第一个当成上一次值，当前值是第二个
+假设数组 [1,5,6]
+没有初始值，把第一个当成上一次值，当前值是第二个
 
 <table>
   <tbody>
@@ -364,7 +364,7 @@ const arr = [1,2,3,4,5,6,7,8,9,10]
   </tbody>
 </table>
 
-假设数组[1,5,6]初始值 10
+假设数组 [1,5,6] 初始值 10
 如果有初始值，初始值作为上一次值，第一个作为当前值
 
 <table>
@@ -391,8 +391,8 @@ const arr = [1,2,3,4,5,6,7,8,9,10]
         })
 ```
 
-> [!TIP]
-> 实际过程可以理解为函数嵌套，首先是数组的每个项传给 item，然后调用 function(callback 函数)。对于 find 来说，只要 callback 返回为真就行（比如返回 0，undefined，null 都不会结束 find），所以实际上的约束是在 callback 里面的
+> [！TIP]
+> 实际过程可以理解为函数嵌套，首先是数组的每个项传给 item，然后调用 function(callback 函数)。对于 find 来说，只要 callback 返回为真就行 (比如返回 0，undefined，null 都不会结束 find)，所以实际上的约束是在 callback 里面的
 
 ##### Every
 
@@ -468,11 +468,11 @@ toFixed()
 
 ![](/img/static/js-pro/MClrbK0IIoX1NVxyUWsc0VDEnff.png)
 
-## 原型对象（prototype）
+## 原型对象 (prototype)
 
 ![](/img/static/js-pro/Bg0rbVLw5oFLidx5RqbcdFifnWe.png)
 
-> [!TIP]
+> [！TIP]
 > 公共的属性写到构造函数里面，公共的方法写到原型身上
 
 ```javascript
@@ -626,7 +626,7 @@ const obj = {
         fn.call(obj,1,2)
 ```
 
-> [!TIP]
+> [！TIP]
 > arg1,arg2 是给 fun 的参数
 
 #### apply()
@@ -651,7 +651,7 @@ const obj = {
         console.log(Math.max.apply(null,arr))
 ```
 
-> [!TIP]
+> [！TIP]
 > argsArray 是传递给 fun 参数
 
 #### bind()
