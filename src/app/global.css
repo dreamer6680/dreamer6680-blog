@@ -276,67 +276,6 @@ div[data-state='open'].fixed.inset-0.z-50 {
   }
 }
 
-/* 复制按钮容器和按钮样式 */
-div[class*="bg-fd-card"]:has(button[aria-label='Copy Text']),
-div[class*="bg-fd-card"]:has(button[aria-label='Copied Text']) {
-  right: 26px;
-  top: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #818181;
-  color: #818181;
-  border: none;
-  border-radius: 4px;
-  background: rgba(0, 0, 0, 0.01);
-  -webkit-backdrop-filter: blur(5px);
-  backdrop-filter: blur(5px);
-  &:hover {
-    cursor: pointer;
-  }
-}
-
-/* 按钮内部样式 */
-button[aria-label='Copy Text'],
-button[aria-label='Copied Text'] {
-  color: #818181;
-  background-color: transparent;
-  border: none;
-  padding: 0;
-  &:hover {
-    cursor: pointer;
-  }
-}
-
-button[aria-label='Copy Text'] svg {
-  display: none;
-}
-
-button[aria-label='Copy Text']::before {
-  content: '';
-  background-image: url('/public/icons/copy.svg');
-  width: 26px;
-  height: 26px;
-  transition: filter 0.2s ease; 
-}
-
-/* 鼠标悬停时使复制图标颜色变深 */
-button[aria-label='Copy Text']:hover::before {
-  filter: brightness(0.7); /* 降低亮度使颜色变深 */
-}
-
-button[aria-label='Copied Text'] {
-  width: 26px;
-  height: 26px;
-  /* transition: filter 0.2s ease; */
-}
-
-button[aria-label='Copied Text'] svg {
-  width: 20px;
-  height: 20px;
-  transition: filter 0.2s ease;
-}
-
 
 div[data-rmiz-modal-content] {
   background-color: none !important;

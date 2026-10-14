@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Card } from "fumadocs-ui/components/card";
 
 export default function HomePage() {
   return (

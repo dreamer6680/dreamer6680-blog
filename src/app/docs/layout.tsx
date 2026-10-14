@@ -37,6 +37,7 @@ export default function Layout({ children }: LayoutProps<'/docs'>) {
       title: (
         <div className="flex items-center justify-center h-14">
           <h1 className="text-2xl font-bold text-blue-500 text-center">dreamer6680</h1>
+          <img src="/image.png" alt="logo" className='h-14 w-auto' />
         </div>
       ),
       mode: 'top'
