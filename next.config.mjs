@@ -1,14 +1,6 @@
 import { createMDX } from 'fumadocs-mdx/next';
 
-const withMDX = createMDX({
-  mdxOptions: {
-    remarkPlugins: {
-      image: {
-        checkImageSize: false
-      }
-    }
-  }
-});
+const withMDX = createMDX();
 
 /** @type {import('next').NextConfig} */
 const config = {
@@ -31,7 +23,6 @@ const config = {
   images: {
     unoptimized: true,
     dangerouslyAllowSVG: true,
-    domains: ['oss.laf.run', 'static.ppinfra.com', 'cdn.jsdelivr.net'],
     remotePatterns: [
       {
         protocol: 'https',
