@@ -194,11 +194,10 @@ div.bg-fd-secondary:has(pre)::-webkit-scrollbar-thumb:hover {
 
 /* 代码块中的滚动条样式优化 */
 
-/* 图片居中显示 */
+/* 图片居中显示（仅作用于文档正文，避免误伤导航栏 logo 等 UI 图片） */
 .fumadocs-content img,
 .mdx-content img,
-.prose img,
-img {
+.prose img {
   display: block !important;
   margin-left: auto !important;
   margin-right: auto !important;
