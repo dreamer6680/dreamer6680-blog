@@ -3,16 +3,16 @@ import { appName, gitConfig } from './shared';
 
 export function BrandLogo() {
   return (
-    <span className="inline-flex items-center">
+    <span className="inline-flex shrink-0 items-center">
       <img
         src="/logo-header-light.png"
         alt={appName}
-        className="h-11 w-auto dark:hidden"
+        className="h-9 w-auto shrink-0 object-contain sm:h-10 dark:hidden"
       />
       <img
         src="/logo-home-dark.png"
         alt={appName}
-        className="hidden h-11 w-auto dark:block"
+        className="hidden h-9 w-auto shrink-0 object-contain sm:h-10 dark:block"
       />
     </span>
   );
