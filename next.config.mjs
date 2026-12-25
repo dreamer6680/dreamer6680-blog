@@ -4,7 +4,8 @@ const withMDX = createMDX();
 
 /** @type {import('next').NextConfig} */
 const config = {
-  output: 'standalone',
+  // Vercel 使用原生适配器打包，Next.js 16.3 下同时开启 standalone 会触发 next-server.js.nft.json ENOENT
+  output: process.env.VERCEL ? undefined : 'standalone',
   reactStrictMode: true,
   compress: true,
   async headers() {
