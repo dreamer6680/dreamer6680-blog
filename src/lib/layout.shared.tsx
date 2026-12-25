@@ -1,15 +1,27 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
 import { appName, gitConfig } from './shared';
 
+export function BrandLogo() {
+  return (
+    <span className="inline-flex items-center">
+      <img
+        src="/logo-header-light.png"
+        alt={appName}
+        className="h-11 w-auto dark:hidden"
+      />
+      <img
+        src="/logo-home-dark.png"
+        alt={appName}
+        className="hidden h-11 w-auto dark:block"
+      />
+    </span>
+  );
+}
+
 export function baseOptions(): BaseLayoutProps {
   return {
     nav: {
-      // JSX supported
-      title:  (
-        <div className="flex items-center justify-center h-14">
-          <h1 className="text-2xl font-bold text-blue-500 text-center">{appName}</h1>
-        </div>
-      ),
+      title: <BrandLogo />,
     },
     githubUrl: `https://github.com/${gitConfig.user}/${gitConfig.repo}`,
   };

@@ -1,6 +1,6 @@
 import { source } from '@/lib/source';
 import { DocsLayout } from 'fumadocs-ui/layouts/notebook';
-import { baseOptions } from '@/lib/layout.shared';
+import { baseOptions, BrandLogo } from '@/lib/layout.shared';
 import { AISearch, AISearchPanel, AISearchTrigger } from '@/components/ai/search';
 import { MessageCircleIcon } from 'lucide-react';
 import { cn } from '@/lib/cn';
@@ -34,12 +34,7 @@ export default function Layout({ children }: LayoutProps<'/docs'>) {
     <DocsLayout
     {...baseOptions()}
     nav={{
-      title: (
-        <div className="flex items-center justify-center h-14">
-          <h1 className="text-2xl font-bold text-blue-500 text-center">dreamer6680</h1>
-          <img src="/image.png" alt="logo" className='h-14 w-auto' />
-        </div>
-      ),
+      title: <BrandLogo />,
       mode: 'top'
     }}
     tree={source.getPageTree()}
