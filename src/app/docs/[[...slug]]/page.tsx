@@ -16,10 +16,17 @@ import { gitConfig } from "@/lib/shared";
 // 在构建时导入静态数据
 import docLastModifiedData from '@/data/doc-last-modified.json';
 
+function getDocPage(slug?: string[]) {
+  return (
+    source.getPage(slug) ??
+    source.getPage(slug?.map((segment) => encodeURI(segment)))
+  );
+}
+
 export default async function Page(props: PageProps<"/docs/[[...slug]]">) {
   const params = await props.params;
 
-  const page = source.getPage(params.slug?.map(decodeURIComponent));
+  const page = getDocPage(params.slug);
 
 
   if (!page) notFound();
@@ -72,7 +79,7 @@ export async function generateMetadata(
   props: PageProps<"/docs/[[...slug]]">,
 ): Promise<Metadata> {
   const params = await props.params;
-  const page = source.getPage(params.slug);
+  const page = getDocPage(params.slug);
   if (!page) notFound();
 
   return {
